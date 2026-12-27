@@ -1,0 +1,26 @@
+{
+  "seed": 42,
+  "classes": {
+    "plastique_souple": 1,
+    "megot": 2,
+    "bouteille": 3,
+    "carton_papier": 4,
+    "canette": 5,
+    "capsule": 6,
+    "verre_casse": 7,
+    "autre": 8
+  },
+  "regroupement_supercategories": {
+    "Plastic bag & wrapper": "plastique_souple",
+    "Cigarette": "megot",
+    "Bottle": "bouteille",
+    "Carton": "carton_papier",
+    "Paper": "carton_papier",
+    "Paper bag": "carton_papier",
+    "Can": "canette",
+    "Pop tab": "canette",
+    "Bottle cap": "capsule",
+    "Broken glass": "verre_casse"
+  },
+  "par_defaut": "autre"
+}
